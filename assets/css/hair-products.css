@@ -13,3 +13,5 @@
 @media(max-width:1050px){.ih-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ih-tabs button{flex-direction:column;align-items:center;text-align:center}}
 @media(max-width:650px){.ih-heading{grid-template-columns:1fr;gap:5px}.ih-tabs{display:flex;overflow:auto;scroll-snap-type:x mandatory;padding:3px 3px 10px;gap:7px;margin-top:20px}.ih-tabs button{flex:0 0 116px;scroll-snap-align:start;padding:9px;font-size:.69rem}.ih-toolbar{align-items:stretch;flex-direction:column;gap:8px}.ih-toolbar input{width:100%}.ih-grid{grid-template-columns:1fr;gap:11px}.ih-card-head{grid-template-columns:90px minmax(0,1fr);min-height:112px;padding:10px;gap:12px}.ih-card-head .ih-thumb{width:90px;aspect-ratio:1/1}.ih-card h3{font-size:1.18rem}.ih-card .ih-desc{font-size:.77rem}.ih-guide{grid-template-columns:1fr;gap:12px}.ih-cart-jump{flex-wrap:wrap}.ih-options{padding:15px}.ih-swatches button{width:40px;height:40px}}
 @media(prefers-reduced-motion:reduce){.ih-card,.ih-tabs button,.ih-thumb img{animation:none!important;transition:none!important}}
+
+#ih-copy-fallback[hidden]{display:none!important}

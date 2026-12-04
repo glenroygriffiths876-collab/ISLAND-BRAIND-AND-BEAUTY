@@ -1,0 +1,422 @@
+[
+  {
+    "category": "braids",
+    "name": "Knotless box braids",
+    "path": "assets/hairstyles/braids/knotless-box-braids.webp",
+    "width": 305,
+    "height": 354
+  },
+  {
+    "category": "braids",
+    "name": "Boho braids",
+    "path": "assets/hairstyles/braids/boho-braids.webp",
+    "width": 296,
+    "height": 354
+  },
+  {
+    "category": "braids",
+    "name": "Fulani braids",
+    "path": "assets/hairstyles/braids/fulani-braids.webp",
+    "width": 296,
+    "height": 354
+  },
+  {
+    "category": "braids",
+    "name": "Cornrows",
+    "path": "assets/hairstyles/braids/cornrows.webp",
+    "width": 297,
+    "height": 354
+  },
+  {
+    "category": "braids",
+    "name": "Passion twists",
+    "path": "assets/hairstyles/braids/passion-twists.webp",
+    "width": 302,
+    "height": 354
+  },
+  {
+    "category": "braids",
+    "name": "Faux locs",
+    "path": "assets/hairstyles/braids/faux-locs.webp",
+    "width": 305,
+    "height": 371
+  },
+  {
+    "category": "braids",
+    "name": "Feed-in braids",
+    "path": "assets/hairstyles/braids/feed-in-braids.webp",
+    "width": 296,
+    "height": 371
+  },
+  {
+    "category": "braids",
+    "name": "Goddess braids",
+    "path": "assets/hairstyles/braids/goddess-braids.webp",
+    "width": 296,
+    "height": 371
+  },
+  {
+    "category": "braids",
+    "name": "Tribal braids",
+    "path": "assets/hairstyles/braids/tribal-braids.webp",
+    "width": 297,
+    "height": 371
+  },
+  {
+    "category": "braids",
+    "name": "Traditional box braids",
+    "path": "assets/hairstyles/braids/traditional-box-braids.webp",
+    "width": 302,
+    "height": 371
+  },
+  {
+    "category": "sewins",
+    "name": "Traditional sew-in",
+    "path": "assets/hairstyles/sewins/traditional-sew-in.webp",
+    "width": 134,
+    "height": 118
+  },
+  {
+    "category": "sewins",
+    "name": "Body wave sew-in",
+    "path": "assets/hairstyles/sewins/body-wave-sew-in.webp",
+    "width": 640,
+    "height": 616
+  },
+  {
+    "category": "sewins",
+    "name": "Straight sew-in",
+    "path": "assets/hairstyles/sewins/straight-sew-in.webp",
+    "width": 300,
+    "height": 337
+  },
+  {
+    "category": "sewins",
+    "name": "Deep wave sew-in",
+    "path": "assets/hairstyles/sewins/deep-wave-sew-in.webp",
+    "width": 297,
+    "height": 337
+  },
+  {
+    "category": "sewins",
+    "name": "Curly sew-in",
+    "path": "assets/hairstyles/sewins/curly-sew-in.webp",
+    "width": 307,
+    "height": 337
+  },
+  {
+    "category": "sewins",
+    "name": "Closure sew-in",
+    "path": "assets/hairstyles/sewins/closure-sew-in.webp",
+    "width": 129,
+    "height": 118
+  },
+  {
+    "category": "sewins",
+    "name": "Frontal sew-in",
+    "path": "assets/hairstyles/sewins/frontal-sew-in.webp",
+    "width": 130,
+    "height": 118
+  },
+  {
+    "category": "sewins",
+    "name": "Side-part sew-in",
+    "path": "assets/hairstyles/sewins/side-part-sew-in.webp",
+    "width": 304,
+    "height": 368
+  },
+  {
+    "category": "sewins",
+    "name": "Middle-part sew-in",
+    "path": "assets/hairstyles/sewins/middle-part-sew-in.webp",
+    "width": 300,
+    "height": 368
+  },
+  {
+    "category": "sewins",
+    "name": "Kinky straight extensions",
+    "path": "assets/hairstyles/sewins/kinky-straight-extensions.webp",
+    "width": 111,
+    "height": 118
+  },
+  {
+    "category": "wigs",
+    "name": "HD lace-front install",
+    "path": "assets/hairstyles/wigs/hd-lace-front-install.webp",
+    "width": 640,
+    "height": 550
+  },
+  {
+    "category": "wigs",
+    "name": "Straight lace-front wig",
+    "path": "assets/hairstyles/wigs/straight-lace-front-wig.webp",
+    "width": 294,
+    "height": 313
+  },
+  {
+    "category": "wigs",
+    "name": "Body wave wig",
+    "path": "assets/hairstyles/wigs/body-wave-wig.webp",
+    "width": 285,
+    "height": 313
+  },
+  {
+    "category": "wigs",
+    "name": "Deep wave wig",
+    "path": "assets/hairstyles/wigs/deep-wave-wig.webp",
+    "width": 300,
+    "height": 284
+  },
+  {
+    "category": "wigs",
+    "name": "Curly wig",
+    "path": "assets/hairstyles/wigs/curly-wig.webp",
+    "width": 291,
+    "height": 284
+  },
+  {
+    "category": "wigs",
+    "name": "Blunt bob wig",
+    "path": "assets/hairstyles/wigs/blunt-bob-wig.webp",
+    "width": 126,
+    "height": 111
+  },
+  {
+    "category": "wigs",
+    "name": "Pixie wig",
+    "path": "assets/hairstyles/wigs/pixie-wig.webp",
+    "width": 294,
+    "height": 284
+  },
+  {
+    "category": "wigs",
+    "name": "Glueless wig",
+    "path": "assets/hairstyles/wigs/glueless-wig.webp",
+    "width": 291,
+    "height": 313
+  },
+  {
+    "category": "wigs",
+    "name": "Highlighted wig",
+    "path": "assets/hairstyles/wigs/highlighted-wig.webp",
+    "width": 138,
+    "height": 111
+  },
+  {
+    "category": "wigs",
+    "name": "Burgundy wig",
+    "path": "assets/hairstyles/wigs/burgundy-wig.webp",
+    "width": 285,
+    "height": 284
+  },
+  {
+    "category": "natural",
+    "name": "Wash-and-go curls",
+    "path": "assets/hairstyles/natural/wash-and-go-curls.webp",
+    "width": 317,
+    "height": 324
+  },
+  {
+    "category": "natural",
+    "name": "Twist-out",
+    "path": "assets/hairstyles/natural/twist-out.webp",
+    "width": 291,
+    "height": 324
+  },
+  {
+    "category": "natural",
+    "name": "Braid-out",
+    "path": "assets/hairstyles/natural/braid-out.webp",
+    "width": 292,
+    "height": 324
+  },
+  {
+    "category": "natural",
+    "name": "Silk press",
+    "path": "assets/hairstyles/natural/silk-press.webp",
+    "width": 292,
+    "height": 324
+  },
+  {
+    "category": "natural",
+    "name": "Blowout",
+    "path": "assets/hairstyles/natural/blowout.webp",
+    "width": 304,
+    "height": 324
+  },
+  {
+    "category": "natural",
+    "name": "Afro",
+    "path": "assets/hairstyles/natural/afro.webp",
+    "width": 317,
+    "height": 358
+  },
+  {
+    "category": "natural",
+    "name": "Tapered cut",
+    "path": "assets/hairstyles/natural/tapered-cut.webp",
+    "width": 291,
+    "height": 358
+  },
+  {
+    "category": "natural",
+    "name": "Finger coils",
+    "path": "assets/hairstyles/natural/finger-coils.webp",
+    "width": 292,
+    "height": 358
+  },
+  {
+    "category": "natural",
+    "name": "Flat twists",
+    "path": "assets/hairstyles/natural/flat-twists.webp",
+    "width": 292,
+    "height": 358
+  },
+  {
+    "category": "natural",
+    "name": "Natural puff",
+    "path": "assets/hairstyles/natural/natural-puff.webp",
+    "width": 304,
+    "height": 358
+  },
+  {
+    "category": "short",
+    "name": "Blunt bob",
+    "path": "assets/hairstyles/short/blunt-bob.webp",
+    "width": 304,
+    "height": 340
+  },
+  {
+    "category": "short",
+    "name": "Asymmetrical bob",
+    "path": "assets/hairstyles/short/asymmetrical-bob.webp",
+    "width": 298,
+    "height": 340
+  },
+  {
+    "category": "short",
+    "name": "Layered bob",
+    "path": "assets/hairstyles/short/layered-bob.webp",
+    "width": 302,
+    "height": 340
+  },
+  {
+    "category": "short",
+    "name": "Pixie cut",
+    "path": "assets/hairstyles/short/pixie-cut.webp",
+    "width": 297,
+    "height": 340
+  },
+  {
+    "category": "short",
+    "name": "Tapered fade",
+    "path": "assets/hairstyles/short/tapered-fade.webp",
+    "width": 295,
+    "height": 340
+  },
+  {
+    "category": "short",
+    "name": "Curly crop",
+    "path": "assets/hairstyles/short/curly-crop.webp",
+    "width": 304,
+    "height": 358
+  },
+  {
+    "category": "short",
+    "name": "Finger waves",
+    "path": "assets/hairstyles/short/finger-waves.webp",
+    "width": 298,
+    "height": 358
+  },
+  {
+    "category": "short",
+    "name": "Short silk press",
+    "path": "assets/hairstyles/short/short-silk-press.webp",
+    "width": 302,
+    "height": 358
+  },
+  {
+    "category": "short",
+    "name": "Undercut",
+    "path": "assets/hairstyles/short/undercut.webp",
+    "width": 297,
+    "height": 358
+  },
+  {
+    "category": "short",
+    "name": "Sculpted natural cut",
+    "path": "assets/hairstyles/short/sculpted-natural-cut.webp",
+    "width": 295,
+    "height": 358
+  },
+  {
+    "category": "updos",
+    "name": "Braided updo",
+    "path": "assets/hairstyles/updos/braided-updo.webp",
+    "width": 304,
+    "height": 365
+  },
+  {
+    "category": "updos",
+    "name": "Sleek bun",
+    "path": "assets/hairstyles/updos/sleek-bun.webp",
+    "width": 290,
+    "height": 365
+  },
+  {
+    "category": "updos",
+    "name": "Textured bun",
+    "path": "assets/hairstyles/updos/textured-bun.webp",
+    "width": 308,
+    "height": 365
+  },
+  {
+    "category": "updos",
+    "name": "High ponytail",
+    "path": "assets/hairstyles/updos/high-ponytail.webp",
+    "width": 296,
+    "height": 365
+  },
+  {
+    "category": "updos",
+    "name": "Low ponytail",
+    "path": "assets/hairstyles/updos/low-ponytail.webp",
+    "width": 298,
+    "height": 365
+  },
+  {
+    "category": "updos",
+    "name": "Braided ponytail",
+    "path": "assets/hairstyles/updos/braided-ponytail.webp",
+    "width": 304,
+    "height": 357
+  },
+  {
+    "category": "updos",
+    "name": "Half-up curls",
+    "path": "assets/hairstyles/updos/half-up-curls.webp",
+    "width": 290,
+    "height": 357
+  },
+  {
+    "category": "updos",
+    "name": "Faux-hawk updo",
+    "path": "assets/hairstyles/updos/faux-hawk-updo.webp",
+    "width": 308,
+    "height": 357
+  },
+  {
+    "category": "updos",
+    "name": "Twisted chignon",
+    "path": "assets/hairstyles/updos/twisted-chignon.webp",
+    "width": 296,
+    "height": 357
+  },
+  {
+    "category": "updos",
+    "name": "Bridal updo",
+    "path": "assets/hairstyles/updos/bridal-updo.webp",
+    "width": 298,
+    "height": 357
+  }
+]

@@ -1,0 +1,1305 @@
+{
+  "version": "2026-12-04",
+  "currency": "USD",
+  "status": "proposed estimates – owner approval required",
+  "styles": [
+    {
+      "category": "braids",
+      "name": "Knotless box braids",
+      "path": "assets/hairstyles/braids/knotless-box-braids.webp",
+      "width": 305,
+      "height": 354,
+      "base": 160,
+      "type": "braids",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "braids",
+      "name": "Boho braids",
+      "path": "assets/hairstyles/braids/boho-braids.webp",
+      "width": 296,
+      "height": 354,
+      "base": 210,
+      "type": "braids",
+      "service": "Boho braids",
+      "curlUpgrade": true
+    },
+    {
+      "category": "braids",
+      "name": "Fulani braids",
+      "path": "assets/hairstyles/braids/fulani-braids.webp",
+      "width": 296,
+      "height": 354,
+      "base": 185,
+      "type": "braids",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "braids",
+      "name": "Cornrows",
+      "path": "assets/hairstyles/braids/cornrows.webp",
+      "width": 297,
+      "height": 354,
+      "base": 85,
+      "type": "rows",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "braids",
+      "name": "Passion twists",
+      "path": "assets/hairstyles/braids/passion-twists.webp",
+      "width": 302,
+      "height": 354,
+      "base": 165,
+      "type": "braids",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "braids",
+      "name": "Faux locs",
+      "path": "assets/hairstyles/braids/faux-locs.webp",
+      "width": 305,
+      "height": 371,
+      "base": 190,
+      "type": "braids",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "braids",
+      "name": "Feed-in braids",
+      "path": "assets/hairstyles/braids/feed-in-braids.webp",
+      "width": 296,
+      "height": 371,
+      "base": 100,
+      "type": "rows",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "braids",
+      "name": "Goddess braids",
+      "path": "assets/hairstyles/braids/goddess-braids.webp",
+      "width": 296,
+      "height": 371,
+      "base": 195,
+      "type": "braids",
+      "service": "Braids / protective style",
+      "curlUpgrade": true
+    },
+    {
+      "category": "braids",
+      "name": "Tribal braids",
+      "path": "assets/hairstyles/braids/tribal-braids.webp",
+      "width": 297,
+      "height": 371,
+      "base": 180,
+      "type": "braids",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "braids",
+      "name": "Traditional box braids",
+      "path": "assets/hairstyles/braids/traditional-box-braids.webp",
+      "width": 302,
+      "height": 371,
+      "base": 155,
+      "type": "braids",
+      "service": "Braids / protective style"
+    },
+    {
+      "category": "sewins",
+      "name": "Traditional sew-in",
+      "path": "assets/hairstyles/sewins/traditional-sew-in.webp",
+      "width": 134,
+      "height": 118,
+      "base": 155,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Body wave sew-in",
+      "path": "assets/hairstyles/sewins/body-wave-sew-in.webp",
+      "width": 640,
+      "height": 616,
+      "base": 165,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Straight sew-in",
+      "path": "assets/hairstyles/sewins/straight-sew-in.webp",
+      "width": 300,
+      "height": 337,
+      "base": 155,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Deep wave sew-in",
+      "path": "assets/hairstyles/sewins/deep-wave-sew-in.webp",
+      "width": 297,
+      "height": 337,
+      "base": 175,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Curly sew-in",
+      "path": "assets/hairstyles/sewins/curly-sew-in.webp",
+      "width": 307,
+      "height": 337,
+      "base": 175,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Closure sew-in",
+      "path": "assets/hairstyles/sewins/closure-sew-in.webp",
+      "width": 129,
+      "height": 118,
+      "base": 185,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Frontal sew-in",
+      "path": "assets/hairstyles/sewins/frontal-sew-in.webp",
+      "width": 130,
+      "height": 118,
+      "base": 210,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Side-part sew-in",
+      "path": "assets/hairstyles/sewins/side-part-sew-in.webp",
+      "width": 304,
+      "height": 368,
+      "base": 165,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Middle-part sew-in",
+      "path": "assets/hairstyles/sewins/middle-part-sew-in.webp",
+      "width": 300,
+      "height": 368,
+      "base": 165,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "sewins",
+      "name": "Kinky straight extensions",
+      "path": "assets/hairstyles/sewins/kinky-straight-extensions.webp",
+      "width": 111,
+      "height": 118,
+      "base": 180,
+      "type": "sewins",
+      "service": "Sew-in"
+    },
+    {
+      "category": "wigs",
+      "name": "HD lace-front install",
+      "path": "assets/hairstyles/wigs/hd-lace-front-install.webp",
+      "width": 640,
+      "height": 550,
+      "base": 165,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "wigs",
+      "name": "Straight lace-front wig",
+      "path": "assets/hairstyles/wigs/straight-lace-front-wig.webp",
+      "width": 294,
+      "height": 313,
+      "base": 145,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "wigs",
+      "name": "Body wave wig",
+      "path": "assets/hairstyles/wigs/body-wave-wig.webp",
+      "width": 285,
+      "height": 313,
+      "base": 155,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "wigs",
+      "name": "Deep wave wig",
+      "path": "assets/hairstyles/wigs/deep-wave-wig.webp",
+      "width": 300,
+      "height": 284,
+      "base": 165,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "wigs",
+      "name": "Curly wig",
+      "path": "assets/hairstyles/wigs/curly-wig.webp",
+      "width": 291,
+      "height": 284,
+      "base": 165,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "wigs",
+      "name": "Blunt bob wig",
+      "path": "assets/hairstyles/wigs/blunt-bob-wig.webp",
+      "width": 126,
+      "height": 111,
+      "base": 135,
+      "type": "wigs",
+      "service": "Wig install",
+      "fixedLength": true
+    },
+    {
+      "category": "wigs",
+      "name": "Pixie wig",
+      "path": "assets/hairstyles/wigs/pixie-wig.webp",
+      "width": 294,
+      "height": 284,
+      "base": 120,
+      "type": "wigs",
+      "service": "Wig install",
+      "fixedLength": true
+    },
+    {
+      "category": "wigs",
+      "name": "Glueless wig",
+      "path": "assets/hairstyles/wigs/glueless-wig.webp",
+      "width": 291,
+      "height": 313,
+      "base": 110,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "wigs",
+      "name": "Highlighted wig",
+      "path": "assets/hairstyles/wigs/highlighted-wig.webp",
+      "width": 138,
+      "height": 111,
+      "base": 155,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "wigs",
+      "name": "Burgundy wig",
+      "path": "assets/hairstyles/wigs/burgundy-wig.webp",
+      "width": 285,
+      "height": 284,
+      "base": 155,
+      "type": "wigs",
+      "service": "Wig install"
+    },
+    {
+      "category": "natural",
+      "name": "Wash-and-go curls",
+      "path": "assets/hairstyles/natural/wash-and-go-curls.webp",
+      "width": 317,
+      "height": 324,
+      "base": 65,
+      "type": "natural",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "natural",
+      "name": "Twist-out",
+      "path": "assets/hairstyles/natural/twist-out.webp",
+      "width": 291,
+      "height": 324,
+      "base": 75,
+      "type": "natural",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "natural",
+      "name": "Braid-out",
+      "path": "assets/hairstyles/natural/braid-out.webp",
+      "width": 292,
+      "height": 324,
+      "base": 75,
+      "type": "natural",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "natural",
+      "name": "Silk press",
+      "path": "assets/hairstyles/natural/silk-press.webp",
+      "width": 292,
+      "height": 324,
+      "base": 85,
+      "type": "natural",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "natural",
+      "name": "Blowout",
+      "path": "assets/hairstyles/natural/blowout.webp",
+      "width": 304,
+      "height": 324,
+      "base": 70,
+      "type": "natural",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "natural",
+      "name": "Afro",
+      "path": "assets/hairstyles/natural/afro.webp",
+      "width": 317,
+      "height": 358,
+      "base": 60,
+      "type": "natural",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "natural",
+      "name": "Tapered cut",
+      "path": "assets/hairstyles/natural/tapered-cut.webp",
+      "width": 291,
+      "height": 358,
+      "base": 90,
+      "type": "natural",
+      "service": "Hair consultation",
+      "fixedNatural": true
+    },
+    {
+      "category": "natural",
+      "name": "Finger coils",
+      "path": "assets/hairstyles/natural/finger-coils.webp",
+      "width": 292,
+      "height": 358,
+      "base": 80,
+      "type": "natural",
+      "service": "Hair consultation",
+      "fixedNatural": true
+    },
+    {
+      "category": "natural",
+      "name": "Flat twists",
+      "path": "assets/hairstyles/natural/flat-twists.webp",
+      "width": 292,
+      "height": 358,
+      "base": 80,
+      "type": "natural",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "natural",
+      "name": "Natural puff",
+      "path": "assets/hairstyles/natural/natural-puff.webp",
+      "width": 304,
+      "height": 358,
+      "base": 65,
+      "type": "natural",
+      "service": "Hair consultation",
+      "fixedNatural": true
+    },
+    {
+      "category": "short",
+      "name": "Blunt bob",
+      "path": "assets/hairstyles/short/blunt-bob.webp",
+      "width": 304,
+      "height": 340,
+      "base": 85,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Asymmetrical bob",
+      "path": "assets/hairstyles/short/asymmetrical-bob.webp",
+      "width": 298,
+      "height": 340,
+      "base": 95,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Layered bob",
+      "path": "assets/hairstyles/short/layered-bob.webp",
+      "width": 302,
+      "height": 340,
+      "base": 95,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Pixie cut",
+      "path": "assets/hairstyles/short/pixie-cut.webp",
+      "width": 297,
+      "height": 340,
+      "base": 90,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Tapered fade",
+      "path": "assets/hairstyles/short/tapered-fade.webp",
+      "width": 295,
+      "height": 340,
+      "base": 65,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Curly crop",
+      "path": "assets/hairstyles/short/curly-crop.webp",
+      "width": 304,
+      "height": 358,
+      "base": 85,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Finger waves",
+      "path": "assets/hairstyles/short/finger-waves.webp",
+      "width": 298,
+      "height": 358,
+      "base": 85,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Short silk press",
+      "path": "assets/hairstyles/short/short-silk-press.webp",
+      "width": 302,
+      "height": 358,
+      "base": 85,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Undercut",
+      "path": "assets/hairstyles/short/undercut.webp",
+      "width": 297,
+      "height": 358,
+      "base": 75,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "short",
+      "name": "Sculpted natural cut",
+      "path": "assets/hairstyles/short/sculpted-natural-cut.webp",
+      "width": 295,
+      "height": 358,
+      "base": 90,
+      "type": "short",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Braided updo",
+      "path": "assets/hairstyles/updos/braided-updo.webp",
+      "width": 304,
+      "height": 365,
+      "base": 125,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Sleek bun",
+      "path": "assets/hairstyles/updos/sleek-bun.webp",
+      "width": 290,
+      "height": 365,
+      "base": 100,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Textured bun",
+      "path": "assets/hairstyles/updos/textured-bun.webp",
+      "width": 308,
+      "height": 365,
+      "base": 115,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "High ponytail",
+      "path": "assets/hairstyles/updos/high-ponytail.webp",
+      "width": 296,
+      "height": 365,
+      "base": 130,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Low ponytail",
+      "path": "assets/hairstyles/updos/low-ponytail.webp",
+      "width": 298,
+      "height": 365,
+      "base": 110,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Braided ponytail",
+      "path": "assets/hairstyles/updos/braided-ponytail.webp",
+      "width": 304,
+      "height": 357,
+      "base": 145,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Half-up curls",
+      "path": "assets/hairstyles/updos/half-up-curls.webp",
+      "width": 290,
+      "height": 357,
+      "base": 120,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Faux-hawk updo",
+      "path": "assets/hairstyles/updos/faux-hawk-updo.webp",
+      "width": 308,
+      "height": 357,
+      "base": 125,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Twisted chignon",
+      "path": "assets/hairstyles/updos/twisted-chignon.webp",
+      "width": 296,
+      "height": 357,
+      "base": 135,
+      "type": "updos",
+      "service": "Hair consultation"
+    },
+    {
+      "category": "updos",
+      "name": "Bridal updo",
+      "path": "assets/hairstyles/updos/bridal-updo.webp",
+      "width": 298,
+      "height": 357,
+      "base": 185,
+      "type": "updos",
+      "service": "Hair consultation"
+    }
+  ],
+  "fields": {
+    "braids": [
+      {
+        "id": "size",
+        "label": "Braid size",
+        "default": 1,
+        "options": [
+          [
+            "Large / jumbo",
+            -35
+          ],
+          [
+            "Medium",
+            0
+          ],
+          [
+            "Smedium",
+            35
+          ],
+          [
+            "Small",
+            70
+          ]
+        ]
+      },
+      {
+        "id": "length",
+        "label": "Braid length",
+        "default": 1,
+        "options": [
+          [
+            "Shoulder",
+            0
+          ],
+          [
+            "Mid-back",
+            20
+          ],
+          [
+            "Waist",
+            45
+          ],
+          [
+            "Hip / butt",
+            75
+          ],
+          [
+            "Thigh",
+            110
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "label": "Braiding hair colour",
+        "options": [
+          [
+            "1 – Jet black",
+            0
+          ],
+          [
+            "1B – Natural black",
+            0
+          ],
+          [
+            "2 – Dark brown",
+            0
+          ],
+          [
+            "4 – Brown",
+            0,
+            true
+          ],
+          [
+            "27 – Honey blonde",
+            0,
+            true
+          ],
+          [
+            "30 – Auburn",
+            0,
+            true
+          ],
+          [
+            "613 – Blonde",
+            0,
+            true
+          ],
+          [
+            "Burgundy / 99J",
+            0,
+            true
+          ],
+          [
+            "Mixed / ombré",
+            0,
+            true
+          ],
+          [
+            "Custom colour",
+            0,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "hair",
+        "label": "Hair preference",
+        "options": [
+          [
+            "Standard braiding hair (1, 1B, 2)",
+            0
+          ],
+          [
+            "Bring my own hair",
+            0
+          ],
+          [
+            "Specialty / human hair — quote required",
+            0,
+            true
+          ]
+        ]
+      }
+    ],
+    "rows": [
+      {
+        "id": "size",
+        "label": "Number of braids",
+        "default": 0,
+        "options": [
+          [
+            "4–6 rows",
+            0
+          ],
+          [
+            "7–10 rows",
+            35
+          ],
+          [
+            "11–16 rows",
+            65
+          ],
+          [
+            "17+ / intricate pattern",
+            95,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "length",
+        "label": "Length",
+        "options": [
+          [
+            "Shoulder / standard",
+            0
+          ],
+          [
+            "Mid-back",
+            20
+          ],
+          [
+            "Waist",
+            40
+          ],
+          [
+            "Hip / butt",
+            65
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "label": "Braiding hair colour",
+        "options": [
+          [
+            "1 – Jet black",
+            0
+          ],
+          [
+            "1B – Natural black",
+            0
+          ],
+          [
+            "2 – Dark brown",
+            0
+          ],
+          [
+            "Custom / mixed colour",
+            0,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "hair",
+        "label": "Hair preference",
+        "options": [
+          [
+            "Standard braiding hair (1, 1B, 2)",
+            0
+          ],
+          [
+            "Bring my own hair",
+            0
+          ],
+          [
+            "Specialty hair — quote required",
+            0,
+            true
+          ]
+        ]
+      }
+    ],
+    "sewins": [
+      {
+        "id": "length",
+        "label": "Extension length",
+        "options": [
+          [
+            "12–16 inches",
+            0
+          ],
+          [
+            "18–22 inches",
+            15
+          ],
+          [
+            "24–28 inches",
+            35
+          ],
+          [
+            "30+ inches",
+            55
+          ]
+        ]
+      },
+      {
+        "id": "amount",
+        "label": "Number of bundles",
+        "options": [
+          [
+            "Up to 3",
+            0
+          ],
+          [
+            "4 bundles",
+            15
+          ],
+          [
+            "5 bundles",
+            30
+          ]
+        ]
+      },
+      {
+        "id": "part",
+        "label": "Preferred part",
+        "options": [
+          [
+            "As pictured / stylist recommendation",
+            0
+          ],
+          [
+            "Middle part",
+            0
+          ],
+          [
+            "Side part",
+            0
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "label": "Extension colour",
+        "options": [
+          [
+            "Natural black / dark brown",
+            0
+          ],
+          [
+            "Blonde / honey",
+            0,
+            true
+          ],
+          [
+            "Burgundy / red",
+            0,
+            true
+          ],
+          [
+            "Highlighted / ombré",
+            0,
+            true
+          ],
+          [
+            "Custom colour",
+            0,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "hair",
+        "label": "Hair supply",
+        "options": [
+          [
+            "I will supply bundles",
+            0
+          ],
+          [
+            "Request bundles from salon — separate quote",
+            0,
+            true
+          ]
+        ]
+      }
+    ],
+    "wigs": [
+      {
+        "id": "length",
+        "label": "Wig length",
+        "options": [
+          [
+            "As pictured / up to 16 inches",
+            0
+          ],
+          [
+            "18–22 inches",
+            15
+          ],
+          [
+            "24–28 inches",
+            30
+          ],
+          [
+            "30+ inches",
+            45
+          ]
+        ]
+      },
+      {
+        "id": "condition",
+        "label": "Wig condition",
+        "options": [
+          [
+            "New / ready to install",
+            0
+          ],
+          [
+            "Previously worn — lace cleaning",
+            30
+          ]
+        ]
+      },
+      {
+        "id": "part",
+        "label": "Preferred part",
+        "options": [
+          [
+            "As pictured / stylist recommendation",
+            0
+          ],
+          [
+            "Middle part",
+            0
+          ],
+          [
+            "Side part",
+            0
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "label": "Wig colour",
+        "options": [
+          [
+            "As pictured / natural black",
+            0
+          ],
+          [
+            "Brown",
+            0,
+            true
+          ],
+          [
+            "Blonde",
+            0,
+            true
+          ],
+          [
+            "Burgundy",
+            0,
+            true
+          ],
+          [
+            "Highlights / ombré",
+            0,
+            true
+          ],
+          [
+            "Custom colour",
+            0,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "hair",
+        "label": "Wig supply",
+        "options": [
+          [
+            "I will supply my wig",
+            0
+          ],
+          [
+            "Request a wig from salon — separate quote",
+            0,
+            true
+          ]
+        ]
+      }
+    ],
+    "natural": [
+      {
+        "id": "length",
+        "label": "Current hair length",
+        "options": [
+          [
+            "Short",
+            0
+          ],
+          [
+            "Shoulder",
+            15
+          ],
+          [
+            "Mid-back or longer",
+            30
+          ]
+        ]
+      },
+      {
+        "id": "density",
+        "label": "Hair density",
+        "options": [
+          [
+            "Fine / medium",
+            0
+          ],
+          [
+            "Thick / high density",
+            20
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "label": "Colour preference",
+        "options": [
+          [
+            "Keep my current colour",
+            0
+          ],
+          [
+            "Ask about colour service",
+            0,
+            true
+          ]
+        ]
+      }
+    ],
+    "short": [
+      {
+        "id": "length",
+        "label": "Preferred finish length",
+        "options": [
+          [
+            "As pictured",
+            0
+          ],
+          [
+            "Shorter",
+            0
+          ],
+          [
+            "Longer",
+            0,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "condition",
+        "label": "Cut requirement",
+        "options": [
+          [
+            "Style existing cut",
+            0
+          ],
+          [
+            "Reshape / precision cut",
+            25
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "label": "Colour preference",
+        "options": [
+          [
+            "Keep my current colour",
+            0
+          ],
+          [
+            "Ask about colour service",
+            0,
+            true
+          ]
+        ]
+      }
+    ],
+    "updos": [
+      {
+        "id": "length",
+        "label": "Hair length",
+        "options": [
+          [
+            "Short / shoulder",
+            0
+          ],
+          [
+            "Mid-back",
+            15
+          ],
+          [
+            "Waist or longer",
+            30
+          ]
+        ]
+      },
+      {
+        "id": "hair",
+        "label": "Extension preference",
+        "options": [
+          [
+            "Natural hair / bring my own extensions",
+            0
+          ],
+          [
+            "Request extensions from salon — separate quote",
+            0,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "colour",
+        "label": "Colour preference",
+        "options": [
+          [
+            "Keep my current colour",
+            0
+          ],
+          [
+            "Match extensions to my hair",
+            0,
+            true
+          ],
+          [
+            "Request custom colour",
+            0,
+            true
+          ]
+        ]
+      },
+      {
+        "id": "occasion",
+        "label": "Occasion",
+        "options": [
+          [
+            "Everyday / special event",
+            0
+          ],
+          [
+            "Wedding / bridal consultation",
+            0,
+            true
+          ]
+        ]
+      }
+    ]
+  },
+  "extras": {
+    "braids": [
+      [
+        "Curly ends",
+        20
+      ],
+      [
+        "Beads / accessories",
+        15
+      ],
+      [
+        "Braid takedown",
+        65,
+        true
+      ]
+    ],
+    "rows": [
+      [
+        "Beads / accessories",
+        15
+      ],
+      [
+        "Braid takedown",
+        50,
+        true
+      ]
+    ],
+    "sewins": [
+      [
+        "Wand curls / styling",
+        35
+      ],
+      [
+        "Extra braid-down preparation",
+        25
+      ],
+      [
+        "Existing install removal",
+        50
+      ]
+    ],
+    "wigs": [
+      [
+        "Wand curls / styling",
+        35
+      ],
+      [
+        "Lace customisation",
+        25
+      ],
+      [
+        "Existing install removal",
+        45
+      ]
+    ],
+    "natural": [
+      [
+        "Deep conditioning",
+        25
+      ],
+      [
+        "Trim",
+        20
+      ]
+    ],
+    "short": [
+      [
+        "Deep conditioning",
+        25
+      ],
+      [
+        "Hair accessories",
+        15
+      ]
+    ],
+    "updos": [
+      [
+        "Decorative accessories",
+        15
+      ],
+      [
+        "Extra detailing",
+        30
+      ]
+    ]
+  },
+  "sources": [
+    "https://crownedbysisi.com/appointments",
+    "https://booksy.com/en-us/1330111_silkpress-braiding-and-extensions_hair-salon_15761_tampa",
+    "https://square.site/book/L8XN1QYM31XF2/flawlessbymeami-tampa-fl",
+    "https://square.site/book/0219K5A47X7ES/goddess-stylez-tampa-fl",
+    "https://square.site/book/QX4ZV94K4AAW4/continuous-slay-hair-boutique-tampa-fl",
+    "https://booksy.com/en-us/488338_just-hair-by-star_hair-salon_15761_tampa",
+    "https://hellorevelle.com/salons/the-disco-dolls-studio-tampa-fl"
+  ]
+}
